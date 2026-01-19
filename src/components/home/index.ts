@@ -1,0 +1,9 @@
+export { Header } from './Header';
+export { ErrorAlert } from './ErrorAlert';
+export { HeroSection } from './HeroSection';
+export { CategoryGrid } from './CategoryGrid';
+export { DifficultySelector } from './DifficultySelector';
+export { QuestionCounter } from './QuestionCounter';
+export { StartButton } from './StartButton';
+export { BackgroundEffects } from './BackgroundEffects';
+export { Footer } from './Footer';
